@@ -1,4 +1,4 @@
-__Código 1__
+__Exercício 1__
 
 Esse programa faz a soma de dois valores e após isso mostra o valor para o usuário
 
@@ -16,7 +16,7 @@ int main()
 }
 ```
 
-__Código 2__
+__Exercício 2__
 
 Esse programa faz o calculo do volume de uma caixa
 
@@ -36,7 +36,7 @@ int main()
 }
 ```
 
-__Código 3__
+__Exercício 3__
 
 Esse programa faz o calculo do salario bruto, salario liquido, e o desconto a partido do valor por hora e quantidade de horas trabalhadas 
 
