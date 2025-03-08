@@ -15,3 +15,19 @@ int main()
 }
 ```
 
+__Exercício 5__
+ Desenvolver um programa que leia o valor de uma compra, considere que será parcelada em 10x, calcule e informe o valor da prestação. 
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    int valor, soma;
+    printf("Informe o valor inteiro da compra que será dividida em 10x: ");
+    scanf("%d", &valor);
+    soma=valor/10;
+    printf("O valor de cada prestação será de: %.2d", soma);
+}
+```
+
