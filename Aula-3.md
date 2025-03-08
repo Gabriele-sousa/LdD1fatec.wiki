@@ -16,6 +16,7 @@ int main()
 ```
 
 __Exercício 5__
+
  Desenvolver um programa que leia o valor de uma compra, considere que será parcelada em 10x, calcule e informe o valor da prestação. 
 
 ```ruby
