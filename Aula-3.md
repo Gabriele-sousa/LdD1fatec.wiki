@@ -33,3 +33,24 @@ int main()
 ```
 
 https://onlinegdb.com/M_KVE1Pxfz
+
+__Exercício 6__
+
+Elaborar um programa que efetue a apresentação do valor da conversão em real de um valor lido em dólar. O programa deve solicitar o valor da cotação do dólar e também a quantidade de dólares disponível com o usuário, para que seja apresentado o valor em moeda brasileira.
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float real, dolar, cotacao;
+    printf("insira o valor de dolares: ");
+    scanf("%f", &dolar);
+    printf("insira a cotação do dolar atualmente: ");
+    scanf("%f", &cotacao);
+    real=dolar*cotacao;
+    printf("O valor em real será de: %.2f", real);
+}
+
+```
+https://onlinegdb.com/jzDmny-HY
