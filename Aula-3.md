@@ -77,3 +77,28 @@ int main()
 ```
 
 https://onlinegdb.com/vpEfEQBr6h
+
+__Exercício 8__
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float custo, raio, altura, tampas, lateral, resultado;
+    printf("Informe a altura do tanque cilíndrico: ");
+    scanf("%f", &altura);
+    printf("Informe o raio do tanque: ");
+    scanf("%f", &raio);
+    printf("Informe o preço da mão de obra: ");
+    scanf("%f", &custo);
+    tampas=2*3.14159*raio;
+    lateral=altura*2*3.14159*raio;
+    resultado=custo*(tampas+lateral);
+    printf("O custo da mão de obra será de %.2f", resultado);
+
+}
+
+```
+
+https://onlinegdb.com/K75DQMJLy
