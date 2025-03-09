@@ -54,3 +54,26 @@ int main()
 
 ```
 https://onlinegdb.com/jzDmny-HY
+
+__Exercício 7__
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float tempo, rendimento, velocidade,distancia, litros;
+    printf("Informe quanto durou a viagem: ");
+    scanf("%f", &tempo);
+    printf("Informe o rendimento do seu carro: ");
+    scanf("%f", &rendimento);
+    printf("Informe a média da velocidade durante a viagem: ");
+    scanf("%f", &velocidade);
+    distancia=tempo*velocidade;
+    litros=distancia/rendimento;
+    printf("A quantidade de combustivel gasto na viagem foi de: %.2f\n", litros);
+    printf("E a distancia percorrida foi de: %.2f", distancia);
+}
+```
+
+https://onlinegdb.com/vpEfEQBr6h
