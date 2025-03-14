@@ -34,3 +34,5 @@ int main()
 ```
 
 https://onlinegdb.com/SVD4gNW36
+
+https://onlinegdb.com/rG_soPi4zE
