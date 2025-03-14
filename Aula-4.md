@@ -23,8 +23,8 @@ int main()
     {
         somaMais= (-numB+sqrt(delta))/(2*numA);
         somaMenos= (-numB-sqrt(delta))/(2*numA);
-        printf("O resultado positivo será de %.1f\n", somaMais);
-        printf("O resultado negativo será de %.1f", somaMenos);
+        printf("O resultado positivo será de %.f\n", somaMais);
+        printf("O resultado negativo será de %.f", somaMenos);
     }
     else
         printf("Delta é um numero negativo, então não tem solução");
@@ -33,4 +33,4 @@ int main()
 }
 ```
 
-https://onlinegdb.com/Boohxfiby
+https://onlinegdb.com/SVD4gNW36
