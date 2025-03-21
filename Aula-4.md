@@ -100,3 +100,12 @@ int main()
 ```
 
 https://onlinegdb.com/uYQ9mO-Pa
+
+__Exercício 17__
+
+Retome o exercício 12 e amplie para que, em caso de recuperação, seja lida a nota de recuperação. Ao final, o programa deverá informar a situação final, Aprovado, Aprovado em Recuperação ou Reprovado. 
+
+```ruby
+
+```
+
