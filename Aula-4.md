@@ -35,4 +35,27 @@ int main()
 
 https://onlinegdb.com/SVD4gNW36
 
-https://onlinegdb.com/rG_soPi4zE
+__Exercício 15__
+
+Desenvolva um programa que  efetue o cálculo do reajuste de salário de um funcionário. Considere que o funcionário deverá receber um reajuste de 15% caso seu salário seja menor que 500. Se o salário for maior ou igual a 500, mas menor ou igual a 1000, seu reajuste será de 10%; caso maior que 1000, o reajuste deverá ser de 5%. 
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float s; 
+    printf("Digite o valor do seu salário: ");
+    scanf("%f", &s);
+    if(s<500)
+      s=s*1.15;
+    else
+        if(s<=1000)
+            s=s*1.1;
+    else
+        s=s*1.05;
+    printf("O seu novo salario será de R$ %.2f", s);
+}
+```
+
+https://onlinegdb.com/k7gBA73z1
