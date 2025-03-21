@@ -102,3 +102,72 @@ int main()
 ```
 
 https://onlinegdb.com/K75DQMJLy
+
+__Exercício 9__
+
+Desenvolva um programa que leia um valor inteiro, verifique e informe se o valor é positivo.
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float num;
+    printf("Digite um número: ");
+    scanf("%f", &num);
+    if(num>=0)
+    printf("O número digitado é positivo");
+    if(num<0)
+    printf("O número digitado não é positivo");
+    
+}
+```
+
+https://onlinegdb.com/lv65loBOi
+
+__Exercício 10__
+
+Complemente o exercício 9 informando se é negativo ou se é nulo/positivo.
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float num;
+    printf("Digite um número: ");
+    scanf("%f", &num);
+    if(num>0)
+    printf("O número digitado é positivo");
+    if(num=0)
+    printf("O número digitado é nulo");
+    
+}
+```
+
+https://onlinegdb.com/yFNFPIC3h
+
+__Exercício 11__
+
+Complemente o exercício 9 para testar e informar se o valor é positivo, negativo ou nulo.
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float num;
+    printf("Digite um número: ");
+    scanf("%f", &num);
+    if(num>0)
+    printf("O número digitado é positivo");
+    if(num<0)
+    printf("O número digitado não é positivo");
+    if(num=0)
+    printf("O número digitado é nulo");
+    
+
+}
+```
+
+https://onlinegdb.com/wEXybLNWZ
