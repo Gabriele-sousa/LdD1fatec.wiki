@@ -59,3 +59,44 @@ int main()
 ```
 
 https://onlinegdb.com/k7gBA73z1
+
+__Exercício 16__
+
+Desenvolva um programa que leia cinco números inteiros, identifique e apresente o maior valor.
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    int num1,num2,num3,num4,num5, max;
+    printf("Digite o primeiro número: ");
+        scanf("%d", &num1);
+   
+    printf("Digite o segundo número: ");
+        scanf("%d", &num2);
+    
+    printf("Digite o terceiro número: ");
+        scanf("%d", &num3);
+    
+    printf("Digite o quarto número: ");
+        scanf("%d", &num4);
+    
+    printf("Digite o quinto número: ");
+        scanf("%d", &num5);
+    
+    max=num1;
+    if(num2>max)
+        max=num2;
+    if(num3>max)
+        max=num3;
+    if(num4>max)
+        max=num4;
+    if(num5>max)
+        max=num5;
+    printf(" O maior valor é %d", max);
+    
+}
+```
+
+https://onlinegdb.com/uYQ9mO-Pa
