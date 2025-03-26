@@ -1,0 +1,1 @@
+Exercício extra - sem número - um desafio) Desenvolva um programa que seja capaz de descobrir, por meio de perguntas lógicas (verdadeiro ou falso) sobre características físicas, um animal que o usuário tenha em mente. Considere os animais: pato, águia, galinha, avestruz, pinguim, morcego, ornitorrinco, leão, gato, onça pintada, baleia, tubarão, lambari, enguia e arraia.
