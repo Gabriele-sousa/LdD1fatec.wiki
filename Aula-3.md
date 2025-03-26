@@ -171,3 +171,48 @@ int main()
 ```
 
 https://onlinegdb.com/wEXybLNWZ
+
+__Atividade 12__
+Desenvolva um programa que leia as notas dessa disciplina, prova 1 (P1), média de atividades (ATV1), prova 2 (P2), média de atividades (ATV2). O programa deverá calcular a média e informar se o aluno foi aprovado ou precisa de recuperação. Lembrando que as atividades correspondem a 30% e as provas a 70% da nota. 
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float P1, ATV1, P2, ATV2, MEDIA;
+    printf("Digite a nota da sua P1: ");
+    scanf("%f", &P1);
+    printf("Digite a nota da sua Atividade 1: ");
+    scanf("%f", &ATV1);
+    printf("Digite a nota da sua P2: ");
+    scanf("%f", &P2);
+    printf("Digite a nota da sua atividade 2: ");
+    scanf("%f", &ATV2);
+    
+    MEDIA = (0.3*((ATV1+ATV2)/2)) + (0.7*((P1+P2)/2));
+    
+    if(MEDIA>=6)
+    printf("aprovado com a media de %.1f", MEDIA);
+    else
+    printf("reprovado com a media de %.1f", MEDIA);
+    
+    return 0;
+}
+```
+
+https://onlinegdb.com/RPFk9bHG8v
+
+__Exercício 13__
+
+ Desenvolva um programa que apresente um menu com 4 opções, 
+1- Azul
+2- Amarelo
+3- Verde
+4- Vermelho.
+O programa deverá ler a opção escolhida e informar a cor correspondente.
+Caso seja digitado um valor diferente, informe “branco”.
+
+```ruby
+
+```
