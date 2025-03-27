@@ -214,5 +214,28 @@ O programa deverá ler a opção escolhida e informar a cor correspondente.
 Caso seja digitado um valor diferente, informe “branco”.
 
 ```ruby
+#include <stdio.h>
 
+int main()
+{
+    int cor;
+    printf("Escolha uma entre essas quatro cores: \n[1- Azul] \n[2- Amarelo]\n[3- Verde] \n[4- Vermelho]\n");
+    scanf("%d", &cor);
+    
+    if(cor==1)
+    printf("A cor escolhida foi Azul! ");
+    else
+    if(cor==2)
+    printf("A cor escolhida foi Amarelo! ");
+    else
+    if(cor==3)
+    printf("A cor escolhida foi verde! ");
+    else 
+    if(cor==4)
+    printf("A cor escolhida foi vermelho! ");
+    
+    return 0;
+}
 ```
+
+https://onlinegdb.com/VLx1Zb0cAk
