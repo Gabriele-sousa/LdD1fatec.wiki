@@ -106,6 +106,37 @@ __Exercício 17__
 Retome o exercício 12 e amplie para que, em caso de recuperação, seja lida a nota de recuperação. Ao final, o programa deverá informar a situação final, Aprovado, Aprovado em Recuperação ou Reprovado. 
 
 ```ruby
+#include <stdio.h>
 
+int main()
+{
+    float P1, ATV1, P2, ATV2, P3, MEDIA;
+    printf("Digite a nota da sua P1: ");
+    scanf("%f", &P1);
+    printf("Digite a nota da sua Atividade 1: ");
+    scanf("%f", &ATV1);
+    printf("Digite a nota da sua P2: ");
+    scanf("%f", &P2);
+    printf("Digite a nota da sua atividade 2: ");
+    scanf("%f", &ATV2);
+    
+    MEDIA = (0.3*((ATV1+ATV2)/2)) + (0.7*((P1+P2)/2));
+    
+    if(MEDIA>=6)
+    printf("aprovado com a media de %.1f", MEDIA);
+    
+    else{
+    printf("reprovado com a media de %.1f", MEDIA);
+    printf("\ninforme a nota da recuperação: ");
+    scanf("%f", &P3);}
+    if(P3>=6)
+    printf("Aprovado com recuperação obs: A nota da aprovação pela recuperação será lançada como 6.0 ");
+    else
+    printf("reprovado");
+    
+    
+    return 0;
+}
 ```
 
+https://onlinegdb.com/sostMsfvY
