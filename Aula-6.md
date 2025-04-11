@@ -41,3 +41,31 @@ int main()
 
 ```
 https://onlinegdb.com/5T9PhpEaw
+
+__Exercicio 26__
+
+Desenvolva um programa que leia um valor e apresente na tela a tabuada desse valor. Por exemplo, se o usuário digitar 3 teremos:
+1 x 3 = 3
+2 x 3 = 6
+3 x 3 = 9
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    int x, y, valor;
+    printf("Digite um numero de 0 a 9: ");
+    scanf("%d", &x);
+    
+    y=0;
+    
+    while(y<=10)
+    {
+        valor=x*y;
+        printf("\nO valor é de %d x %d é: %d", x, y, valor);
+        y=y+1;
+    }
+
+}
+```
