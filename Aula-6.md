@@ -72,6 +72,9 @@ int main()
 
 __Exercício 27__
 
+Desenvolva um programa que escreva na tela uma tabela de equivalência entre graus Celsius e Graus Fahrenheit, de 10 até 38 Celsius. 
+
+
 ```ruby
 #include <stdio.h>
 
