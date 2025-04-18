@@ -69,3 +69,26 @@ int main()
 
 }
 ```
+
+__Exercício 27__
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    float f, c;
+    
+    c=1;
+    
+    while(c<=38){
+        f=(9*c+160)/5;
+        printf("%.1f oC -- %.1f oF\n", c, f);
+        c++;
+    }
+
+
+
+```
+
+https://onlinegdb.com/cYDfTSmI4
