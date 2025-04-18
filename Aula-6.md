@@ -87,11 +87,11 @@ int main()
     while(c<=38){
         f=(9*c+160)/5;
         printf("%.1f oC -- %.1f oF\n", c, f);
-        c++;
+        c=c+1;
     }
 
 
 
 ```
 
-https://onlinegdb.com/cYDfTSmI4
+https://onlinegdb.com/OxUP14nLn
