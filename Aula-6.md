@@ -123,3 +123,26 @@ int main()
 ```
 
 https://onlinegdb.com/ZfzfO0AIR
+
+__Exercicio 30_
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    int B, E, R;
+    printf("Informe a base: ");
+    scanf("%d", &B);
+    printf("Informe o valor do expoente: ");
+    scanf("%d", &E);
+    R=1;
+    while(E>=1){
+        R=R*B;
+        E--;
+    }
+    printf("%d", R);
+    return 0;
+}
+```
+https://onlinegdb.com/aHMYh4prP
