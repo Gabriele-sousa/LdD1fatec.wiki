@@ -95,3 +95,31 @@ int main()
 ```
 
 https://onlinegdb.com/OxUP14nLn
+
+__Exercício 29__
+
+Desenvolva um programa que calcule e informe o resultado do fatorial de um número lido. Observe que, por exemplo, 
+5! = 5 x 4 x 3 x 2 x 1 = 120, 
+6! = 6 x 5 x 4 x 3 x 2 x 1 = 720…
+Utilize laço enquanto. 
+
+```ruby
+#include <stdio.h>
+
+int main()
+{
+    int n, f;
+    printf("Digite um numero para a fatoração:");
+    scanf("%d", &n);
+    f=1;
+    while(n>=1){
+    f=f*n;
+    n=n-1;}
+    
+    printf("%d",f);
+    
+    return 0;
+}
+```
+
+https://onlinegdb.com/ZfzfO0AIR
