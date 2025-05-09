@@ -40,3 +40,27 @@ int main()
 }
 ```
 https://onlinegdb.com/UYY9DB0MH
+
+#include <stdio.h>
+
+int main()
+{
+    int x, y, valor;
+    
+    printf("Digite um valor para descobrir a tabuada dele: ");
+    scanf("%d", &x);
+    
+    y=1;
+    
+    do
+    {
+    valor=x*y;
+    printf("\n %d ", valor);
+    y++;
+    }
+    
+    while(y<=10);
+    
+}
+
+https://onlinegdb.com/gqDzS0Fga
