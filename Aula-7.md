@@ -64,3 +64,59 @@ int main()
 }
 
 https://onlinegdb.com/gqDzS0Fga
+
+__Exercício 33__
+
+32) Desenvolva um programa que funcione como um jogo de adivinhação. O usuário informa um número inteiro, entre 0 e 100,  e passa o computador para o segundo jogador. O segundo jogador deve tentar adivinhar o número. A cada número digitado, o programa deve verificar se o número secreto foi digitado informando que o usuário acertou. Caso não tenha acertado, o programa deve informar se o número secreto é maior ou menor que o digitado. Inicialmente o jogador tem 100 pontos, a cada erro, perde 10 pontos. Informar o total de pontos ao final do jogo. 
+
+```ruby
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int adivi, resp, pontos;
+    printf("Digite um numero que outra pessoa irá adivinhar: ");
+    scanf("%d", &resp);
+    system("clear");
+    
+    if (resp < 0 || resp > 100) {
+    printf("Numero invalido! O numero deve estar entre 0 e 100.\n");
+    return 1;
+        
+    }
+    
+    pontos=100;
+    
+    while(adivi != resp && pontos>0)
+    {
+    printf("\nTente adivinhar o numero escolhido: ");
+    scanf("%d", &adivi);
+    
+    if(adivi < resp)
+    {
+    printf("O número secreto é maior.");
+    pontos=pontos-10;
+    }
+    else if(adivi > resp){
+    printf("O número secreto é menor. ");
+    pontos=pontos-10;
+    }
+    else if(adivi == resp){
+    printf("Você acertou o número secreto!! \n");
+    printf("Sua pontuação foi de: %d", pontos);
+    }
+    
+    }
+        
+      if (pontos <= 0 && adivi != resp) {
+        printf("Você não conseguiu acertar o número secreto!! \n");
+    printf("Sua pontuação foi de: %d",pontos);
+    }
+
+    
+    return 0;
+}
+```
+
+https://onlinegdb.com/OlUSu0gl1
