@@ -45,23 +45,31 @@ __Exercicio 40__
 
 int main()
 {
-    int i, linha, coluna, A[5], B[5], C[5], M[5][3];
+    int i, linha, coluna, A[5], B[5], C[5], matriz[5][3];
+    
     for(linha=0;linha<=4;linha++)
         for(coluna=0;coluna<=2;coluna++)
-    {
-    printf(" digite valor para linha %d, coluna %d: ", linha, coluna);
-    scanf("%d", &M[linha][coluna]);
-    }
-    printf("\n");
-    for(linha=0;linha<=5;linha++)
-    {
-        A[linha]=M[linha][0];
-        B[linha]=M[linha][1];
-        C[linha]=M[linha][2];
-    }
+        {
+            printf("Digite um numero para a linha %d e a coluna %d: ",linha ,coluna);
+            scanf("%d", &matriz[linha][coluna]);
+        }
+        
+        for(linha=0;linha<=4;linha++)
+        {
+            A[linha]=matriz[linha][0];
+            B[linha]=matriz[linha][1];
+            C[linha]=matriz[linha][2];
+        }
+        
     printf("Vetor A  Vetor B  Vetor C \n");
+    
     for(i=0;i<=4;i++)
-    printf("  %d    %d    %d\n", A[i], B[i], C[i]);
+    {
+    printf("   %d         %d         %d\n", A[i],B[i],C[i]);   
+    }
+        
+    return 0;
 }
+
 ```
-https://onlinegdb.com/oMkANbIfcI
+https://onlinegdb.com/3SPLc0cL6
