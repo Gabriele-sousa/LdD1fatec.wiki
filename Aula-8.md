@@ -73,3 +73,29 @@ int main()
 
 ```
 https://onlinegdb.com/3SPLc0cL6
+
+```ruby
+
+#include <stdio.h>
+
+int main()
+{
+    int i, A[10], B[10], C[10];
+    
+    for(i=0;i<=9;i++)
+    {
+    printf("Digite os números para tabela A: ");
+    scanf("%d", &A[i]);
+    printf("Digite os números para tabela B: ");
+    scanf("%d", &B[i]);
+    C[i]=A[i]-B[i];
+    }
+    for(i=0;i<=9;i++)
+    printf(" %d ", C[i]);
+    
+
+}
+
+```
+
+https://onlinegdb.com/5UWeA43xG
